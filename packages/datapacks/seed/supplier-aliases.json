@@ -1,0 +1,164 @@
+{
+  "id": "supplier-aliases",
+  "note": "Rows entered by hand from information the product owner supplied. They outrank name-search matches. Add rows from supplier SDS or product data sheets; keep the source text.",
+  "rows": [
+    {
+      "names": [
+        "Isoraldeine 95",
+        "Isoraldeine 95 (Giv)",
+        "Isoraldeine 95 (Giv) Methyl ionone"
+      ],
+      "type": "single",
+      "cas": [
+        "127-51-5"
+      ],
+      "canonical": "alpha-Isomethyl ionone",
+      "status": "supplier-document",
+      "source": "Givaudan product data for item 23009 'Isoraldeine 95 (Giv) Methyl ionone', pasted by the owner on 18 Oct 2026: EC 204-846-3, CAS EU 127-51-5, CAS TSCA 1335-46-2, FEMA 2714, INCI ALPHA-ISOMETHYL IONONE",
+      "verifiedOn": "2026-10-18",
+      "note": "The supplier lists CAS 127-51-5 for the EU and 1335-46-2 (methyl ionone, mixed isomers) for TSCA. IFRA STD 063 covers the whole group including 127-51-5, so its Category 4 limit applies. Source is a pasted extract, not the original SDS file.",
+      "ec": [
+        "204-846-3"
+      ]
+    },
+    {
+      "names": [
+        "Ambrettolide"
+      ],
+      "type": "single",
+      "cas": [
+        "28645-51-4"
+      ],
+      "canonical": "Ambrettolide (supplier item 23149)",
+      "status": "supplier-document",
+      "source": "Supplier product data for item 23149 'Ambrettolide', pasted by the owner on 18 Oct 2026: EC 249-120-7, CAS EU 28645-51-4",
+      "verifiedOn": "2026-10-18",
+      "note": "The supplier CAS 28645-51-4 is listed by PubChem as cis-isoambrettolide, (Z)-oxacycloheptadec-10-en-2-one (CID 5355293). PubChem uses the plain name Ambrettolide for CAS 123-69-3, (Z)-oxacycloheptadec-8-en-2-one, a different isomer. The supplier document governs, but confirm the CAS on the original SDS. Source is a pasted extract.",
+      "ec": [
+        "249-120-7"
+      ]
+    },
+    {
+      "names": [
+        "Romandolide",
+        "Romandolide (Firmenich)",
+        "Musk methyl propionate"
+      ],
+      "type": "single",
+      "cas": [
+        "236391-76-7"
+      ],
+      "canonical": "Romandolide",
+      "status": "public-web-source",
+      "source": "thegoodscentscompany.com/data/rw1612281.html (also listed there as \"musk methyl propionate\") (retrieved 2026-10-19)",
+      "retrievedOn": "2026-10-19",
+      "note": "Public web source, not a supplier document. No SDS section 3 recorded: the CAS stays UNVERIFIED in the engine until it is."
+    },
+    {
+      "names": [
+        "Applelide",
+        "Applelide (IFF)",
+        "Edenolide"
+      ],
+      "type": "single",
+      "cas": [
+        "478695-70-4"
+      ],
+      "canonical": "Applelide (edenolide)",
+      "status": "owner-stated",
+      "source": "owner's supplier; confirmed by thegoodscentscompany.com/data/rw1033091.html (edenolide) (retrieved 2026-10-19)",
+      "retrievedOn": "2026-10-19",
+      "note": "CAS from the owner's supplier (product page or label, not a dated supplier document), cross-checked on the public page named in the source. No SDS section 3 recorded: the CAS stays UNVERIFIED in the engine until it is. The public page says the CAS is for the sum of isomers."
+    },
+    {
+      "names": [
+        "Pamplefleur",
+        "Pamplefleur (IFF)"
+      ],
+      "type": "single",
+      "cas": [
+        "92585-24-5"
+      ],
+      "canonical": "2-Methyl-4-phenylpentan-1-ol",
+      "status": "public-web-source",
+      "source": "thegoodscentscompany.com/data/rw1047231.html (2-methyl-4-phenylpentan-1-ol) (retrieved 2026-10-19)",
+      "retrievedOn": "2026-10-19",
+      "note": "Public web source, not a supplier document. No SDS section 3 recorded: the CAS stays UNVERIFIED in the engine until it is."
+    },
+    {
+      "names": [
+        "Clearwood",
+        "Clearwood (Firmenich)"
+      ],
+      "type": "single",
+      "cas": [
+        "84238-39-1",
+        "1450625-49-6"
+      ],
+      "canonical": "Clearwood",
+      "status": "owner-stated",
+      "source": "owner's supplier (84238-39-1, the EU CAS); alternate 1450625-49-6 from thegoodscentscompany.com/data/rw1085861.html (retrieved 2026-10-19)",
+      "retrievedOn": "2026-10-19",
+      "note": "Two CAS numbers on record, confirm with the supplier SDS. 84238-39-1 (EU CAS, from the supplier) is used for the EU Annex and IFRA checks; 1450625-49-6 is stored as an alternate and is not used in any check. Treated as a single material at 100 % of the CAS because one CAS was given; confirm the type and composition on the SDS. No SDS section 3 recorded: the CAS stays UNVERIFIED in the engine until it is."
+    },
+    {
+      "names": [
+        "Stemone",
+        "Stemone (Givaudan)"
+      ],
+      "type": "single",
+      "cas": [
+        "22457-23-4"
+      ],
+      "canonical": "Stemone",
+      "status": "owner-stated",
+      "source": "owner's supplier; confirmed by thegoodscentscompany.com/data/rw1010311.html (retrieved 2026-10-19)",
+      "retrievedOn": "2026-10-19",
+      "note": "CAS from the owner's supplier (product page or label, not a dated supplier document), cross-checked on the public page named in the source. No SDS section 3 recorded: the CAS stays UNVERIFIED in the engine until it is. Isomers possible."
+    },
+    {
+      "names": [
+        "Jasmolactone"
+      ],
+      "type": "single",
+      "cas": [
+        "32764-98-0"
+      ],
+      "canonical": "Jasmolactone (8-decen-5-olide, racemic)",
+      "status": "owner-stated",
+      "source": "owner's supplier; confirmed by scentspiracy.com (retrieved 2026-10-19)",
+      "retrievedOn": "2026-10-19",
+      "note": "CAS from the owner's supplier (product page or label, not a dated supplier document), cross-checked on the public page named in the source. No SDS section 3 recorded: the CAS stays UNVERIFIED in the engine until it is. Racemic."
+    },
+    {
+      "names": [
+        "Pharaone",
+        "Pharaone (Givaudan)"
+      ],
+      "type": "single",
+      "cas": [
+        "313973-37-4"
+      ],
+      "canonical": "Pharaone",
+      "status": "owner-stated",
+      "source": "owner's supplier; confirmed by thegoodscentscompany.com/data/rw1584171.html (retrieved 2026-10-19)",
+      "retrievedOn": "2026-10-19",
+      "note": "The CAS is the active. It is sold as 10 % in dipropylene glycol: enter the dilution (0.10) on the formula line, the solvent is not counted. CAS from the owner's supplier (product page or label, not a dated supplier document), cross-checked on the public page named in the source. No SDS section 3 recorded: the CAS stays UNVERIFIED in the engine until it is."
+    },
+    {
+      "names": [
+        "Ambrostar",
+        "Ambrostar (Symrise)"
+      ],
+      "type": "single",
+      "cas": [
+        "1357064-95-9"
+      ],
+      "canonical": "Ambrostar",
+      "status": "owner-stated",
+      "source": "owner's supplier; confirmed by a thefragrancefoundry.com page (retrieved 2026-10-19)",
+      "retrievedOn": "2026-10-19",
+      "note": "CAS from the owner's supplier (product page or label, not a dated supplier document), cross-checked on the public page named in the source. No SDS section 3 recorded: the CAS stays UNVERIFIED in the engine until it is."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_note": "Document template. Edit a copy, then load it in the Documents tab (Document template, Load a settings file). Fonts must be installed on the computer that opens the documents. The DRAFT mark, formula version, data pack versions and date cannot be removed here.",
+  "fontBody": "Calibri",
+  "fontHeading": "Calibri",
+  "bodySizePt": 11,
+  "tableSizePt": 8.5,
+  "headingColor": "#1F3864",
+  "accentColor": "#B42318",
+  "headerText": "",
+  "footerText": "",
+  "logoDataUrl": "",
+  "showToc": true,
+  "showPageNumbers": true,
+  "pageSize": "A4",
+  "marginMm": 18
+}

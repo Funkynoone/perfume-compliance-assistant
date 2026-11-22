@@ -1,0 +1,26 @@
+{
+  "name": "@pc/datapacks",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "data:build": "node src/build-ifra.ts",
+    "data:dictionary": "node src/build-dictionary.ts",
+    "data:annexes": "node src/build-eu-annexes.ts",
+    "data:annexes-nl": "node src/build-eu-annexes.ts 20260518 nld",
+    "data:allergens": "node src/build-allergens.ts",
+    "data:ncs": "node src/build-ncs.ts",
+    "data:aliases": "node src/resolve-aliases.ts",
+    "data:fake52": "node src/build-fake52.ts"
+  },
+  "dependencies": {
+    "@pc/engine": "*",
+    "exceljs": "^4.4.0",
+    "node-html-parser": "^6.1.13"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

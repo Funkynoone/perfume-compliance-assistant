@@ -1,0 +1,49 @@
+{
+  "note": "Snapshot of the isoeugenol entry as printed in Annex III of the consolidated Regulation (EC) No 1223/2009 (18.05.2026). The same cells, including the labelling sentence, were read in the amending Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, Annex point 1, entry 73). The test fails if the importer ever reads this entry differently.",
+  "source": {
+    "regulation": "Regulation (EC) No 1223/2009, consolidated version",
+    "celex": "02009R1223-20260518",
+    "consolidationDate": "2026-05-18",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02009R1223-20260518",
+    "retrieved": "2026-10-17",
+    "sourceSha256": "b17993ae2a05962e1746145bd7c61d55f950af7afc0d434785d279f526c2256b"
+  },
+  "entry": {
+    "annex": "III",
+    "ref": "73",
+    "names": [
+      "Phenol, 2-methoxy-4-(1-propenyl)",
+      "(E)-2-methoxy-4-(prop-1-enyl)phenol;",
+      "(trans-Isoeugenol)",
+      "(Z)-2-methoxy-4-(prop-1-enyl)phenol;",
+      "(cis-Isoeugenol)"
+    ],
+    "inci": [
+      "Isoeugenol"
+    ],
+    "cas": [
+      "97-54-1",
+      "5932-68-3",
+      "5912-86-7"
+    ],
+    "ec": [
+      "202-590-7",
+      "227-678-2",
+      "227-633-7"
+    ],
+    "productTypes": [
+      "(a) Oral products",
+      "(b) Other products"
+    ],
+    "maxConcentrations": [
+      "(b) 0,02 %"
+    ],
+    "other": [
+      "(a) (b)",
+      "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds:",
+      "— 0,001 % in leave-on products",
+      "— 0,01 % in rinse-off products."
+    ],
+    "wording": []
+  }
+}

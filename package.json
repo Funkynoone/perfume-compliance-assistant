@@ -1,0 +1,31 @@
+{
+  "name": "perfume-compliance",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "npm test -w @pc/engine && npm test -w @pc/datapacks",
+    "data:build": "npm run data:build -w @pc/datapacks && npm run data:annexes -w @pc/datapacks && npm run data:annexes-nl -w @pc/datapacks && npm run data:allergens -w @pc/datapacks && npm run data:ncs -w @pc/datapacks && npm run data:dictionary -w @pc/datapacks",
+    "data:aliases": "npm run data:aliases -w @pc/datapacks",
+    "web": "npm run dev -w @pc/web",
+    "package": "node scripts/package-windows.mjs",
+    "test:e2e": "node scripts/e2e-windows.mjs release/PerfumeCompliance/PerfumeCompliance.html both",
+    "docs:samples": "node scripts/render-samples.mjs",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit -p packages/engine && tsc --noEmit -p packages/datapacks && tsc --noEmit -p apps/web",
+    "check": "npm run typecheck && npm run lint && npm test && npm -w @pc/web test",
+    "links:check": "node scripts/links-check.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "axe-core": "^4.14.0",
+    "eslint": "^9.39.5",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.13.0",
+    "typescript-eslint": "^8.71.2"
+  }
+}

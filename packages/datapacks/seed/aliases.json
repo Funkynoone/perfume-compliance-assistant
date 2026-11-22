@@ -1,0 +1,675 @@
+{
+ "id": "aliases",
+ "retrieved": "2026-10-17",
+ "rows": [
+  {
+   "names": [
+    "Iso E Super",
+    "Iso E Super (IFF)",
+    "OTNE",
+    "Tetramethyl acetyloctahydronaphthalenes"
+   ],
+   "type": "single",
+   "cas": [
+    "54464-57-2"
+   ],
+   "canonical": "1-(1,2,3,4,5,6,7,8-Octahydro-2,3,8,8-tetramethyl-2-naphthalenyl)ethanone",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 108242, lookup \"54464-57-2\" (record lists \"Iso E Super\")",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17",
+   "note": "Verified by CAS lookup: the PubChem record for 54464-57-2 lists Iso E Super as a synonym. The trade product is a mixture of isomers: IFRA standard 068 (OTNE) covers 54464-57-2, 54464-59-4, 68155-66-8, 68155-67-9."
+  },
+  {
+   "names": [
+    "Hedione",
+    "Hedione HC",
+    "Hedione (Firmenich)",
+    "Methyl dihydrojasmonate"
+   ],
+   "type": "single",
+   "cas": [
+    "24851-98-7"
+   ],
+   "canonical": "Methyl dihydrojasmonate",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 102861, lookup \"Hedione\"",
+   "pubchemOtherCas": [
+    "128087-96-7"
+   ],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Helional",
+    "Helional (IFF)",
+    "MMDHCA"
+   ],
+   "type": "single",
+   "cas": [
+    "1205-17-0"
+   ],
+   "canonical": "1205-17-0",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 64805, lookup \"Helional\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Cashmeran",
+    "Cashmeran (IFF)",
+    "DPMI"
+   ],
+   "type": "single",
+   "cas": [
+    "33704-61-9"
+   ],
+   "canonical": "Cashmeran",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 92292, lookup \"Cashmeran\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Ambroxan",
+    "Ambroxide",
+    "Ambrox"
+   ],
+   "type": "single",
+   "cas": [
+    "6790-58-5"
+   ],
+   "canonical": "(-)-Ambroxide",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 10857465, lookup \"Ambroxan\"",
+   "pubchemOtherCas": [
+    "100679-85-4"
+   ],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Ethylene brassylate",
+    "Musk T"
+   ],
+   "type": "single",
+   "cas": [
+    "105-95-3"
+   ],
+   "canonical": "Ethylene brassylate",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 61014, lookup \"Ethylene brassylate\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Florol",
+    "Florol (Firmenich)"
+   ],
+   "type": "single",
+   "cas": [
+    "63500-71-0"
+   ],
+   "canonical": "63500-71-0",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 3017432, lookup \"Florol\"",
+   "pubchemOtherCas": [
+    "185019-16-3"
+   ],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Vertofix",
+    "Vertofix (IFF)",
+    "Vertofix Coeur",
+    "Methyl cedryl ketone"
+   ],
+   "type": "mixture",
+   "cas": [
+    "32388-55-9"
+   ],
+   "canonical": "Acetyl cedrene",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 16220111, lookup \"Methyl cedryl ketone\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Pamplefleur",
+    "Pamplefleur (IFF)"
+   ],
+   "type": "single",
+   "cas": [
+    "92585-24-5"
+   ],
+   "canonical": "2-Methyl-4-phenylpentanol",
+   "status": "pubchem-name-match",
+   "source": "PubChem CID 3021997, lookup \"Pamplefleur\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Stemone",
+    "Stemone (Givaudan)"
+   ],
+   "type": "single",
+   "cas": [
+    "22457-23-4"
+   ],
+   "canonical": "Stemone",
+   "status": "pubchem-name-match",
+   "source": "PubChem CID 90787, lookup \"Stemone\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Jasmolactone"
+   ],
+   "type": "single",
+   "cas": [
+    "32764-98-0"
+   ],
+   "canonical": "8-Decen-5-olide",
+   "status": "pubchem-name-match",
+   "source": "PubChem CID 6438319, lookup \"Jasmolactone\"",
+   "pubchemOtherCas": [
+    "75253-68-8"
+   ],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Tonalid",
+    "Tonalide",
+    "AHTN",
+    "Acetyl hexamethyl tetralin"
+   ],
+   "type": "single",
+   "cas": [
+    "1506-02-1",
+    "21145-77-7"
+   ],
+   "canonical": "Tonalide",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 89440, lookup \"Tonalide\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Fructone",
+    "Ethyl acetoacetate ethylene glycol ketal"
+   ],
+   "type": "single",
+   "cas": [
+    "6413-10-1"
+   ],
+   "canonical": "6413-10-1",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 80865, lookup \"Fructone\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Melonal",
+    "2,6-Dimethyl-5-heptenal"
+   ],
+   "type": "single",
+   "cas": [
+    "106-72-9"
+   ],
+   "canonical": "2,6-Dimethyl-5-heptenal",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 61016, lookup \"Melonal\"",
+   "pubchemOtherCas": [
+    "77787-60-1"
+   ],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Heliotropin",
+    "Piperonal"
+   ],
+   "type": "single",
+   "cas": [
+    "120-57-0"
+   ],
+   "canonical": "PIPERONAL",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 8438, lookup \"Heliotropin\"",
+   "pubchemOtherCas": [
+    "30024-74-9"
+   ],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Raspberry ketone",
+    "Frambinone"
+   ],
+   "type": "single",
+   "cas": [
+    "5471-51-2"
+   ],
+   "canonical": "5471-51-2",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 21648, lookup \"Raspberry ketone\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Linalool",
+    "dl-Linalool"
+   ],
+   "type": "single",
+   "cas": [
+    "78-70-6"
+   ],
+   "canonical": "Linalool",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 6549, lookup \"Linalool\"",
+   "pubchemOtherCas": [
+    "22564-99-4"
+   ],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Linalyl acetate"
+   ],
+   "type": "single",
+   "cas": [
+    "115-95-7"
+   ],
+   "canonical": "LINALYL ACETATE",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 8294, lookup \"Linalyl acetate\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Coumarin"
+   ],
+   "type": "single",
+   "cas": [
+    "91-64-5"
+   ],
+   "canonical": "coumarin",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 323, lookup \"Coumarin\"",
+   "pubchemOtherCas": [
+    "103802-83-1"
+   ],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Isoeugenol"
+   ],
+   "type": "single",
+   "cas": [
+    "97-54-1"
+   ],
+   "canonical": "Isoeugenol",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 853433, lookup \"Isoeugenol\"",
+   "pubchemOtherCas": [
+    "5932-68-3"
+   ],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Geraniol"
+   ],
+   "type": "single",
+   "cas": [
+    "106-24-1"
+   ],
+   "canonical": "GERANIOL",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 637566, lookup \"Geraniol\"",
+   "pubchemOtherCas": [
+    "624-15-7"
+   ],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Geranyl acetate"
+   ],
+   "type": "single",
+   "cas": [
+    "105-87-3"
+   ],
+   "canonical": "GERANYL ACETATE",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 1549026, lookup \"Geranyl acetate\"",
+   "pubchemOtherCas": [
+    "68311-13-7",
+    "8022-83-1",
+    "33843-18-4"
+   ],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Neryl acetate"
+   ],
+   "type": "single",
+   "cas": [
+    "141-12-8"
+   ],
+   "canonical": "Neryl acetate",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 1549025, lookup \"Neryl acetate\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Hexyl acetate"
+   ],
+   "type": "single",
+   "cas": [
+    "142-92-7"
+   ],
+   "canonical": "Hexyl acetate",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 8908, lookup \"Hexyl acetate\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Hexyl salicylate"
+   ],
+   "type": "single",
+   "cas": [
+    "6259-76-3"
+   ],
+   "canonical": "Hexyl salicylate",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 22629, lookup \"Hexyl salicylate\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Ethyl butyrate"
+   ],
+   "type": "single",
+   "cas": [
+    "105-54-4"
+   ],
+   "canonical": "ETHYL BUTYRATE",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 7762, lookup \"Ethyl butyrate\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Ethyl vanillin"
+   ],
+   "type": "single",
+   "cas": [
+    "121-32-4"
+   ],
+   "canonical": "3-Ethoxy-4-hydroxybenzaldehyde",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 8467, lookup \"Ethyl vanillin\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Ethyl maltol"
+   ],
+   "type": "single",
+   "cas": [
+    "4940-11-8"
+   ],
+   "canonical": "Ethyl maltol",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 21059, lookup \"Ethyl maltol\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Dihydromyrcenol"
+   ],
+   "type": "single",
+   "cas": [
+    "18479-58-8"
+   ],
+   "canonical": "Dihydromyrcenol",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 29096, lookup \"Dihydromyrcenol\"",
+   "pubchemOtherCas": [
+    "53219-21-9"
+   ],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Dimethyl benzyl carbinyl acetate",
+    "DMBCA",
+    "Dimethylbenzylcarbinyl acetate"
+   ],
+   "type": "single",
+   "cas": [
+    "151-05-3"
+   ],
+   "canonical": "151-05-3",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 9024, lookup \"Dimethylbenzylcarbinyl acetate\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Styralyl acetate",
+    "alpha-Methylbenzyl acetate"
+   ],
+   "type": "single",
+   "cas": [
+    "93-92-5"
+   ],
+   "canonical": "1-Phenylethyl acetate",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 62341, lookup \"Styralyl acetate\"",
+   "pubchemOtherCas": [
+    "29759-11-3",
+    "50373-55-2"
+   ],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Nootkatone",
+    "(+)-Nootkatone"
+   ],
+   "type": "single",
+   "cas": [
+    "4674-50-4"
+   ],
+   "canonical": "NOOTKATONE",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 1268142, lookup \"Nootkatone\"",
+   "pubchemOtherCas": [
+    "28834-25-5"
+   ],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "(Z)-3-Hexen-1-ol",
+    "cis-3-Hexenol",
+    "Leaf alcohol"
+   ],
+   "type": "single",
+   "cas": [
+    "928-96-1"
+   ],
+   "canonical": "cis-3-Hexen-1-ol",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 5281167, lookup \"cis-3-Hexen-1-ol\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "(Z)-3-Hexen-1-yl salicylate",
+    "cis-3-Hexenyl salicylate"
+   ],
+   "type": "single",
+   "cas": [
+    "65405-77-8"
+   ],
+   "canonical": "3-Hexenyl salicylate",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 6021887, lookup \"cis-3-Hexenyl salicylate\"",
+   "pubchemOtherCas": [
+    "68141-22-0"
+   ],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "gamma-Undecalactone",
+    "Gamma-undecalactone (aldehyde C-14)",
+    "Aldehyde C-14 (so-called)",
+    "Peach aldehyde"
+   ],
+   "type": "single",
+   "cas": [
+    "104-67-6"
+   ],
+   "canonical": "Gamma-undecalactone",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 7714, lookup \"gamma-Undecalactone\"",
+   "pubchemOtherCas": [
+    "57084-17-0"
+   ],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "gamma-Octalactone"
+   ],
+   "type": "single",
+   "cas": [
+    "104-50-7"
+   ],
+   "canonical": "GAMMA-OCTALACTONE",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 7704, lookup \"gamma-Octalactone\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Total damascenone",
+    "Damascenone",
+    "beta-Damascenone"
+   ],
+   "type": "single",
+   "cas": [
+    "23696-85-7"
+   ],
+   "canonical": "DTXSID6041397",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 62775, lookup \"Damascenone\"",
+   "pubchemOtherCas": [],
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Isoraldeine 95",
+    "alpha-Isomethyl ionone"
+   ],
+   "type": "single",
+   "cas": [
+    "127-51-5"
+   ],
+   "canonical": "3-Methyl-4-(2,6,6-trimethyl-2-cyclohexen-1-yl)-3-buten-2-one",
+   "status": "verified-pubchem",
+   "source": "PubChem CID 5372174, lookup \"alpha-Isomethyl ionone\"",
+   "pubchemOtherCas": [
+    "15789-90-9"
+   ],
+   "verifiedOn": "2026-10-17",
+   "note": "Isoraldeine 95 is treated as alpha-isomethyl ionone (assumption from the product owner's plan): confirm with the supplier."
+  },
+  {
+   "names": [
+    "Vetiver oil",
+    "Vetiver oil Haiti",
+    "Vetiveria zizanioides root oil"
+   ],
+   "type": "natural",
+   "cas": [],
+   "status": "no-cas-by-design",
+   "source": "curated: natural or base material, identity only, constituents unknown",
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Litsea cubeba fruit oil",
+    "Litsea cubeba oil",
+    "May chang oil"
+   ],
+   "type": "natural",
+   "cas": [],
+   "status": "no-cas-by-design",
+   "source": "curated: natural or base material, identity only, constituents unknown",
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Coriander seed oil",
+    "Coriander oil"
+   ],
+   "type": "natural",
+   "cas": [],
+   "status": "no-cas-by-design",
+   "source": "curated: natural or base material, identity only, constituents unknown",
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Elemi resinoid",
+    "Elemi"
+   ],
+   "type": "natural",
+   "cas": [],
+   "status": "no-cas-by-design",
+   "source": "curated: natural or base material, identity only, constituents unknown",
+   "verifiedOn": "2026-10-17"
+  },
+  {
+   "names": [
+    "Cassis base 345B",
+    "Cassis base"
+   ],
+   "type": "base",
+   "cas": [],
+   "status": "no-cas-by-design",
+   "source": "curated: natural or base material, identity only, constituents unknown",
+   "verifiedOn": "2026-10-17"
+  }
+ ]
+}

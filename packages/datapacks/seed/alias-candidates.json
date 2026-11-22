@@ -1,0 +1,455 @@
+{
+ "note": "Input to resolve-aliases.ts. 'expect' is a CAS hint written from memory: it is NEVER stored unless PubChem lists it for the looked-up name. Rows without 'expect' take their CAS from PubChem only. Naturals and bases have no CAS and no constituents.",
+ "candidates": [
+  {
+   "names": [
+    "Iso E Super",
+    "Iso E Super (IFF)",
+    "OTNE",
+    "Tetramethyl acetyloctahydronaphthalenes"
+   ],
+   "lookup": "54464-57-2",
+   "expect": [
+    "54464-57-2"
+   ],
+   "mustInclude": "Iso E Super",
+   "note": "Verified by CAS lookup: the PubChem record for 54464-57-2 lists Iso E Super as a synonym. The trade product is a mixture of isomers: IFRA standard 068 (OTNE) covers 54464-57-2, 54464-59-4, 68155-66-8, 68155-67-9."
+  },
+  {
+   "names": [
+    "Hedione",
+    "Hedione HC",
+    "Hedione (Firmenich)",
+    "Methyl dihydrojasmonate"
+   ],
+   "lookup": "Hedione",
+   "expect": [
+    "24851-98-7"
+   ]
+  },
+  {
+   "names": [
+    "Helional",
+    "Helional (IFF)",
+    "MMDHCA"
+   ],
+   "lookup": "Helional",
+   "expect": [
+    "1205-17-0"
+   ]
+  },
+  {
+   "names": [
+    "Cashmeran",
+    "Cashmeran (IFF)",
+    "DPMI"
+   ],
+   "lookup": "Cashmeran",
+   "expect": [
+    "33704-61-9"
+   ]
+  },
+  {
+   "names": [
+    "Ambroxan",
+    "Ambroxide",
+    "Ambrox"
+   ],
+   "lookup": "Ambroxan",
+   "expect": [
+    "6790-58-5"
+   ]
+  },
+  {
+   "names": [
+    "Ethylene brassylate",
+    "Musk T"
+   ],
+   "lookup": "Ethylene brassylate",
+   "expect": [
+    "105-95-3"
+   ]
+  },
+  {
+   "names": [
+    "Florol",
+    "Florol (Firmenich)"
+   ],
+   "lookup": "Florol",
+   "expect": [
+    "63500-71-0"
+   ]
+  },
+  {
+   "names": [
+    "Vertofix",
+    "Vertofix (IFF)",
+    "Vertofix Coeur",
+    "Methyl cedryl ketone"
+   ],
+   "lookup": "Methyl cedryl ketone",
+   "expect": [
+    "32388-55-9"
+   ],
+   "type": "mixture"
+  },
+  {
+   "names": [
+    "Romandolide",
+    "Romandolide (Firmenich)"
+   ],
+   "lookup": "Romandolide"
+  },
+  {
+   "names": [
+    "Applelide",
+    "Applelide (IFF)"
+   ],
+   "lookup": "Applelide"
+  },
+  {
+   "names": [
+    "Pamplefleur",
+    "Pamplefleur (IFF)"
+   ],
+   "lookup": "Pamplefleur"
+  },
+  {
+   "names": [
+    "Clearwood",
+    "Clearwood (Firmenich)"
+   ],
+   "lookup": "Clearwood"
+  },
+  {
+   "names": [
+    "Stemone",
+    "Stemone (Givaudan)"
+   ],
+   "lookup": "Stemone"
+  },
+  {
+   "names": [
+    "Jasmolactone"
+   ],
+   "lookup": "Jasmolactone"
+  },
+  {
+   "names": [
+    "Pharaone",
+    "Pharaone (Givaudan)"
+   ],
+   "lookup": "Pharaone"
+  },
+  {
+   "names": [
+    "Ambrostar",
+    "Ambrostar (Symrise)"
+   ],
+   "lookup": "Ambrostar"
+  },
+  {
+   "names": [
+    "Tonalid",
+    "Tonalide",
+    "AHTN",
+    "Acetyl hexamethyl tetralin"
+   ],
+   "lookup": "Tonalide",
+   "expect": [
+    "1506-02-1",
+    "21145-77-7"
+   ]
+  },
+  {
+   "names": [
+    "Fructone",
+    "Ethyl acetoacetate ethylene glycol ketal"
+   ],
+   "lookup": "Fructone",
+   "expect": [
+    "6413-10-1"
+   ]
+  },
+  {
+   "names": [
+    "Melonal",
+    "2,6-Dimethyl-5-heptenal"
+   ],
+   "lookup": "Melonal",
+   "expect": [
+    "106-72-9"
+   ]
+  },
+  {
+   "names": [
+    "Heliotropin",
+    "Piperonal"
+   ],
+   "lookup": "Heliotropin",
+   "expect": [
+    "120-57-0"
+   ]
+  },
+  {
+   "names": [
+    "Raspberry ketone",
+    "Frambinone"
+   ],
+   "lookup": "Raspberry ketone",
+   "expect": [
+    "5471-51-2"
+   ]
+  },
+  {
+   "names": [
+    "Linalool",
+    "dl-Linalool"
+   ],
+   "lookup": "Linalool",
+   "expect": [
+    "78-70-6"
+   ]
+  },
+  {
+   "names": [
+    "Linalyl acetate"
+   ],
+   "lookup": "Linalyl acetate",
+   "expect": [
+    "115-95-7"
+   ]
+  },
+  {
+   "names": [
+    "Coumarin"
+   ],
+   "lookup": "Coumarin",
+   "expect": [
+    "91-64-5"
+   ]
+  },
+  {
+   "names": [
+    "Isoeugenol"
+   ],
+   "lookup": "Isoeugenol",
+   "expect": [
+    "97-54-1"
+   ]
+  },
+  {
+   "names": [
+    "Geraniol"
+   ],
+   "lookup": "Geraniol",
+   "expect": [
+    "106-24-1"
+   ]
+  },
+  {
+   "names": [
+    "Geranyl acetate"
+   ],
+   "lookup": "Geranyl acetate",
+   "expect": [
+    "105-87-3"
+   ]
+  },
+  {
+   "names": [
+    "Neryl acetate"
+   ],
+   "lookup": "Neryl acetate",
+   "expect": [
+    "141-12-8"
+   ]
+  },
+  {
+   "names": [
+    "Hexyl acetate"
+   ],
+   "lookup": "Hexyl acetate",
+   "expect": [
+    "142-92-7"
+   ]
+  },
+  {
+   "names": [
+    "Hexyl salicylate"
+   ],
+   "lookup": "Hexyl salicylate",
+   "expect": [
+    "6259-76-3"
+   ]
+  },
+  {
+   "names": [
+    "Ethyl butyrate"
+   ],
+   "lookup": "Ethyl butyrate",
+   "expect": [
+    "105-54-4"
+   ]
+  },
+  {
+   "names": [
+    "Ethyl vanillin"
+   ],
+   "lookup": "Ethyl vanillin",
+   "expect": [
+    "121-32-4"
+   ]
+  },
+  {
+   "names": [
+    "Ethyl maltol"
+   ],
+   "lookup": "Ethyl maltol",
+   "expect": [
+    "4940-11-8"
+   ]
+  },
+  {
+   "names": [
+    "Dihydromyrcenol"
+   ],
+   "lookup": "Dihydromyrcenol",
+   "expect": [
+    "18479-58-8"
+   ]
+  },
+  {
+   "names": [
+    "Dimethyl benzyl carbinyl acetate",
+    "DMBCA",
+    "Dimethylbenzylcarbinyl acetate"
+   ],
+   "lookup": "Dimethylbenzylcarbinyl acetate",
+   "expect": [
+    "151-05-3"
+   ]
+  },
+  {
+   "names": [
+    "Styralyl acetate",
+    "alpha-Methylbenzyl acetate"
+   ],
+   "lookup": "Styralyl acetate",
+   "expect": [
+    "93-92-5"
+   ]
+  },
+  {
+   "names": [
+    "Nootkatone",
+    "(+)-Nootkatone"
+   ],
+   "lookup": "Nootkatone",
+   "expect": [
+    "4674-50-4"
+   ]
+  },
+  {
+   "names": [
+    "(Z)-3-Hexen-1-ol",
+    "cis-3-Hexenol",
+    "Leaf alcohol"
+   ],
+   "lookup": "cis-3-Hexen-1-ol",
+   "expect": [
+    "928-96-1"
+   ]
+  },
+  {
+   "names": [
+    "(Z)-3-Hexen-1-yl salicylate",
+    "cis-3-Hexenyl salicylate"
+   ],
+   "lookup": "cis-3-Hexenyl salicylate",
+   "expect": [
+    "65405-77-8"
+   ]
+  },
+  {
+   "names": [
+    "gamma-Undecalactone",
+    "Gamma-undecalactone (aldehyde C-14)",
+    "Aldehyde C-14 (so-called)",
+    "Peach aldehyde"
+   ],
+   "lookup": "gamma-Undecalactone",
+   "expect": [
+    "104-67-6"
+   ]
+  },
+  {
+   "names": [
+    "gamma-Octalactone"
+   ],
+   "lookup": "gamma-Octalactone",
+   "expect": [
+    "104-50-7"
+   ]
+  },
+  {
+   "names": [
+    "Total damascenone",
+    "Damascenone",
+    "beta-Damascenone"
+   ],
+   "lookup": "Damascenone",
+   "expect": [
+    "23696-85-7"
+   ]
+  },
+  {
+   "names": [
+    "Isoraldeine 95",
+    "alpha-Isomethyl ionone"
+   ],
+   "lookup": "alpha-Isomethyl ionone",
+   "expect": [
+    "127-51-5"
+   ],
+   "note": "Isoraldeine 95 is treated as alpha-isomethyl ionone (assumption from the product owner's plan): confirm with the supplier."
+  },
+  {
+   "names": [
+    "Vetiver oil",
+    "Vetiver oil Haiti",
+    "Vetiveria zizanioides root oil"
+   ],
+   "type": "natural"
+  },
+  {
+   "names": [
+    "Litsea cubeba fruit oil",
+    "Litsea cubeba oil",
+    "May chang oil"
+   ],
+   "type": "natural"
+  },
+  {
+   "names": [
+    "Coriander seed oil",
+    "Coriander oil"
+   ],
+   "type": "natural"
+  },
+  {
+   "names": [
+    "Elemi resinoid",
+    "Elemi"
+   ],
+   "type": "natural"
+  },
+  {
+   "names": [
+    "Cassis base 345B",
+    "Cassis base"
+   ],
+   "type": "base"
+  }
+ ]
+}
