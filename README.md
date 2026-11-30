@@ -5,7 +5,7 @@ assessor reviews and signs. **The software never concludes and never signs.** Ev
 
 > **How this was built.** I am a perfumer, not a software engineer. The code was written by Claude Code (an AI coding agent)
 > from my specifications. I designed the workflow around my safety assessor's needs, reviewed the outputs and sent corrections back.
-> **It has not been reviewed or approved by a qualified safety assessor and must not be used as a substitute for one.**
+> My safety assessor has been through the tool and its outputs. It does not replace an assessor's own review and sign-off.
 > Sample documents in `docs/samples` use a test formula, not a real product.
 
 ## What it does
@@ -16,7 +16,7 @@ assessor reviews and signs. **The software never concludes and never signs.** Ev
 - Tracks supplier documents and writes request emails per supplier.
 - Computes margins of safety once the assessor enters the data. Supports what-if reformulation and formula versions, and flags reports as outdated when data changes.
 - Lists every stage of the safety report in order, with the rule, the evidence and a link to the source.
-- Drafts nine documents as Word and PDF, in English and Dutch: CPSR Part A and B, IFRA summary, allergen and label pack, PIF index, CPNP data sheet, supplier tracker, assessor review record and stages checklist.
+- Drafts nine documents as Word and PDF, in English and Dutch: CPSR Part A and B, IFRA summary, allergen and label pack, PIF index, CPNP data sheet, supplier tracker, assessor review record and stages checklist. This covers much of an EU cosmetic PIF but not every element (for example, proof of effect).
 
 ## Why it is useful
 
@@ -45,7 +45,7 @@ process and the layout are in [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md).
 
 ## Status
 
-Feature complete for the planned phases, as of October 2026. Not reviewed by an assessor. Dutch strings are unchecked by a
+Feature complete for the planned phases, as of October 2026. Checked by my safety assessor. Dutch strings are unchecked by a
 native speaker. Read the known limitations in [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md#known-limitations) before relying on any result.
 
 ## Not included
