@@ -1,7 +1,8 @@
 # Perfume Compliance Assistant
 
-A local, offline web app that helps a perfumer prepare the EU safety paperwork for a fine fragrance. A qualified safety
-assessor reviews and signs. **The software never concludes and never signs.** Every document it produces is a DRAFT.
+A local, offline web app that helps a safety assessor create and organise the Product Information File (PIF) and safety report
+for a fine fragrance sold in the EU. The perfumer enters the formula and supplier data. The assessor reviews, adds the assessment
+and signs. **The software never concludes and never signs.** Every document it produces is a DRAFT.
 
 > **How this was built.** I am a perfumer, not a software engineer. The code was written by Claude Code (an AI coding agent)
 > from my specifications. I designed the workflow around my safety assessor's needs, reviewed the outputs and sent corrections back.
@@ -15,14 +16,14 @@ assessor reviews and signs. **The software never concludes and never signs.** Ev
 - Handles naturals and mixtures with ranges (worst case at the maximum, label list at the typical value).
 - Tracks supplier documents and writes request emails per supplier.
 - Computes margins of safety once the assessor enters the data. Supports what-if reformulation and formula versions, and flags reports as outdated when data changes.
-- Lists every stage of the safety report in order, with the rule, the evidence and a link to the source.
-- Drafts nine documents as Word and PDF, in English and Dutch: CPSR Part A and B, IFRA summary, allergen and label pack, PIF index, CPNP data sheet, supplier tracker, assessor review record and stages checklist. This covers much of an EU cosmetic PIF but not every element (for example, proof of effect).
+- Guides the assessor and the perfumer through every stage of the safety file, from preparation to maintenance, in order, with the rule, the evidence, who does it and a link to the source.
+- Drafts nine documents as Word and PDF, in English and Dutch: CPSR Part A and B, IFRA summary, allergen and label pack, PIF index, CPNP data sheet, supplier tracker, assessor review record and stages checklist.
 
 ## Why it is useful
 
-Selling a perfume in the EU needs a safety report. Checking every ingredient against several regulations and assembling the
-documents is slow, repetitive work. The tool does the checking and drafting consistently and shows its sources, so the
-assessor can spend the time on judgement.
+Selling a perfume in the EU needs a safety report and a product information file. Checking every ingredient against several
+regulations and assembling the documents is slow, repetitive work. The tool keeps the whole file organised in one place, does
+the checking and drafting consistently and shows its sources, so the assessor can spend the time on judgement.
 
 ## Built with
 
@@ -46,7 +47,7 @@ process and the layout are in [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md).
 ## Status
 
 Feature complete for the planned phases, as of October 2026. Checked by my safety assessor. Dutch strings are unchecked by a
-native speaker. Read the known limitations in [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md#known-limitations) before relying on any result.
+native speaker. The manufacturing description, the GMP statement and proof of effect are checklist items only, with templates in the PIF index and no entry fields. Read the known limitations in [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md#known-limitations) before relying on any result.
 
 ## Not included
 
